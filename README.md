@@ -739,3 +739,10 @@ Every release lists additions under [CHANGELOG.md](./CHANGELOG.md), with `[BREAK
 ## License
 
 MIT. Build whatever you want on top of this.
+
+
+---
+Made with ❤️.
+If you find this project useful, please leave a ⭐.
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
